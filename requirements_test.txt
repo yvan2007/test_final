@@ -1,0 +1,30 @@
+# Dépendances supplémentaires pour les tests
+# Installer avec: pip install -r requirements_test.txt
+
+# Framework de tests
+pytest==7.4.3
+pytest-django==4.7.0
+pytest-cov==4.1.0
+pytest-playwright==0.4.3
+pytest-xdist==3.5.0
+pytest-html==4.1.1
+pytest-timeout==2.2.0
+
+# Tests de performance
+locust==2.17.0
+
+# Fixtures et données de test
+factory-boy==3.3.0
+faker==20.1.0
+
+# Couverture de code
+coverage==7.3.2
+
+# Playwright (déjà dans requirements.txt mais on s'assure)
+# playwright==1.55.0
+
+# Selenium pour tests E2E (alternative à Playwright, mieux intégré avec Django)
+selenium==4.15.2
+webdriver-manager==4.0.1
+
+

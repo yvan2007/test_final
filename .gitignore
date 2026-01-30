@@ -1,1 +1,14 @@
-/venv
+venv/
+__pycache__/
+*.pyc
+db.sqlite3
+*.sqlite3
+media/
+staticfiles/
+tests/reports/
+.pytest_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+~$*

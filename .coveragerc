@@ -1,0 +1,31 @@
+[run]
+source = customer,shop,client,contact,website
+omit = 
+    */migrations/*
+    */tests/*
+    */venv/*
+    */__pycache__/*
+    */staticfiles/*
+    */media/*
+    manage.py
+    */settings.py
+    */wsgi.py
+    */asgi.py
+
+[report]
+exclude_lines =
+    pragma: no cover
+    def __repr__
+    raise AssertionError
+    raise NotImplementedError
+    if __name__ == .__main__.:
+    if TYPE_CHECKING:
+    @abstractmethod
+    class .*\bProtocol\):
+    @(abc\.)?abstractmethod
+
+precision = 2
+show_missing = True
+skip_covered = False
+
+
